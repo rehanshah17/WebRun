@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>WebRun Demo Site</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; }
+    .row { margin: 8px 0; }
+    #panel { border: 1px solid #ddd; padding: 16px; max-width: 420px; }
+    #success { margin-top: 12px; color: #0a7a0a; }
+    #success.pending { color: #555; }
+  </style>
+</head>
+<body>
+  <h1>WebRun Demo Site</h1>
+  <div id="panel">
+    <div class="row">
+      <label>Username</label><br />
+      <input id="username" type="text" />
+    </div>
+    <div class="row">
+      <label>Password</label><br />
+      <input id="password" type="password" />
+    </div>
+    <div class="row">
+      <button id="login">Login</button>
+      <button id="create" disabled>Create</button>
+    </div>
+    <div id="success" class="pending">Not created.</div>
+  </div>
+
+  <script>
+    const loginBtn = document.getElementById("login");
+    const createBtn = document.getElementById("create");
+    const success = document.getElementById("success");
+
+    loginBtn.addEventListener("click", () => {
+      const u = document.getElementById("username").value.trim();
+      const p = document.getElementById("password").value.trim();
+      if (u && p) {
+        createBtn.disabled = false;
+        success.textContent = "Logged in.";
+        success.className = "pending";
+      } else {
+        success.textContent = "Missing credentials.";
+        success.className = "pending";
+      }
+    });
+
+    createBtn.addEventListener("click", () => {
+      success.textContent = "Creating...";
+      success.className = "pending";
+      const base = 200 + Math.floor(Math.random() * 1200);
+      const extra = Math.random() < 0.3 ? 1500 : 0;
+      const delay = base + extra;
+      setTimeout(() => {
+        success.textContent = "Created successfully.";
+        success.className = "ready";
+      }, delay);
+    });
+  </script>
+</body>
+</html>

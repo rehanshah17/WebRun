@@ -1,0 +1,11 @@
+{"type":"step_start","timestamp":"2026-02-20T06:49:30.494Z","stepId":"000","name":"open app","attempt":1,"durationMs":0,"screenshot":"steps/000.png"}
+{"type":"step_end","timestamp":"2026-02-20T06:49:31.690Z","stepId":"000","name":"open app","attempt":1,"durationMs":1195,"ok":true,"screenshot":"steps/000.png"}
+{"type":"step_start","timestamp":"2026-02-20T06:49:31.690Z","stepId":"001","name":"fill login fields","attempt":1,"durationMs":0,"screenshot":"steps/001.png"}
+{"type":"step_end","timestamp":"2026-02-20T06:49:31.772Z","stepId":"001","name":"fill login fields","attempt":1,"durationMs":82,"ok":true,"screenshot":"steps/001.png"}
+{"type":"step_start","timestamp":"2026-02-20T06:49:31.772Z","stepId":"002","name":"click login","attempt":1,"durationMs":0,"screenshot":"steps/002.png"}
+{"type":"step_end","timestamp":"2026-02-20T06:49:31.854Z","stepId":"002","name":"click login","attempt":1,"durationMs":82,"ok":true,"screenshot":"steps/002.png"}
+{"type":"step_start","timestamp":"2026-02-20T06:49:31.854Z","stepId":"003","name":"click create item","attempt":1,"durationMs":0,"screenshot":"steps/003.png"}
+{"type":"step_end","timestamp":"2026-02-20T06:49:31.920Z","stepId":"003","name":"click create item","attempt":1,"durationMs":66,"ok":true,"screenshot":"steps/003.png"}
+{"type":"step_start","timestamp":"2026-02-20T06:49:31.920Z","stepId":"004","name":"verify success message","attempt":1,"durationMs":0,"screenshot":"steps/004.png"}
+{"type":"attempt_fail","timestamp":"2026-02-20T06:49:32.676Z","stepId":"004","name":"verify success message","attempt":1,"durationMs":705,"error":"page.waitForSelector: Timeout 700ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#success.ready') to be visible\u001b[22m\n\n    at /Users/rehanshah/Projects/dev/webrun/demo.js:44:18\n    at Object.step (/Users/rehanshah/Projects/dev/webrun/webrun.js:47:15)\n    at main (/Users/rehanshah/Projects/dev/webrun/demo.js:43:14)","screenshot":"steps/004.png"}
+{"type":"step_end","timestamp":"2026-02-20T06:49:32.924Z","stepId":"004","name":"verify success message","attempt":2,"durationMs":46,"ok":true,"screenshot":"steps/004.png"}
